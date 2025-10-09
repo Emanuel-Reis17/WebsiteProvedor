@@ -53,6 +53,7 @@ A página está otimizada para os principais dispositivos e tamanhos de tela, in
 **Paleta de Cores:**
 
 | Cor           | Hex         |
+|---------------|-------------|
 | True blue     | #0466c8ff |
 | Sapphire      | #0353a4ff |
 | Yale blue     | #023e7dff |
@@ -68,16 +69,9 @@ A página está otimizada para os principais dispositivos e tamanhos de tela, in
 **Tipografia:**
 
 | Uso        | Fonte        |
+|------------|--------------|
 | Títulos    | Tasa Orbiter |
 | Parágrafos | Inter        |
-
-## ✨ Funcionalidades
-
-### Principais
-
-- FAQ interativo - Tirar dúvidas
-- Formulário - Para contato
-- Formulário - Para "trabalhe conosco"
 
 ## ✨ Melhorias Futuras
 
