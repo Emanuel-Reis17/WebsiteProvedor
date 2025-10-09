@@ -6,7 +6,7 @@ Um website fictício para provedores de internet, pensado para facilitar a contr
 
 ## 🔗 Link de Acesso
 
-🔗 Acesse a Landing Page aqui: [Link]
+🔗 Acesse o website aqui: https://website-provedor.vercel.app/
 
 ## 📸 Prévia
 
@@ -24,23 +24,25 @@ Este projeto foi desenvolvido com as seguintes tecnologias:
 
 ```plaintext
 Website Provedor
-    |- public/
-    |- index.html
-    |- src/
-        |- assets/
-            |- css/
-            |- js/
-            |- images/
-        |- components/
-        |- layouts/
-        |- pages/
-    |- jsconfig.json
-    |- package.json
-    |- README.md
+    |- public/
+        |- imgs/
+    |- index.html
+    |- src/
+        |- assets/
+            |- data/
+            |- fonts/
+            |- svgs/
+        |- components/
+        |- layouts/
+        |- pages/
+        |- utils/
+    |- jsconfig.json
+    |- package.json
+    |- README.md
 ```
 
 
-## 📲 Responsividade (em breve)
+## 📲 Responsividade
 
 A página está otimizada para os principais dispositivos e tamanhos de tela, incluindo:
 
@@ -91,4 +93,4 @@ Interatividade com o usuário:
 - Nio Fibra - https://www.niointernet.com.br
 
 Desenvolvido por **Emanuel Reis** | Desenvolvedor Web
-emanuelemreis@gmai.com | @Emanuel-Reis17
+emanuelemreis@gmail.com | @Emanuel-Reis17
