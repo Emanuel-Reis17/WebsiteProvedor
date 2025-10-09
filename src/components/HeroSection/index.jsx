@@ -7,8 +7,7 @@ import Banner from "@components/Banner";
 import Button from "@components/Button";
 import Title from "@components/Title";
 import Block from "@components/Block";
-import Img from '/town.png';
-import { devices } from "@utils/mediaQueries";
+import Img from '/imgs/town.png';
 
 const BlocksContainer = styled.div`
   display: inline-flex;
@@ -89,4 +88,4 @@ const HeroSection = () => {
     )
 }
 
-export default HeroSection
+export default HeroSection;

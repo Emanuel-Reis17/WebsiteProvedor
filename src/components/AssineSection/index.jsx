@@ -4,7 +4,7 @@ import Paragraph from "@components/Paragraph";
 import Title from "@components/Title";
 import Container from "@components/Container";
 
-import Whatsapp from "@assets/imgs/whatsapp.png";
+import Whatsapp from "/imgs/whatsapp.png";
 import { Monitor, PhoneCall } from "lucide-react";
 import { Link } from "react-router";
 import { devices } from "@utils/mediaQueries";

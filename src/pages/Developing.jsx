@@ -1,7 +1,7 @@
 import styled from "styled-components";
 import { Link } from "react-router";
 
-import webDeveloping from "@assets/imgs/web-developing.png";
+import webDeveloping from "/imgs/web-developing.png";
 import Container from "@components/Container";
 import Paragraph from "@components/Paragraph";
 import Button from "@components/Button";

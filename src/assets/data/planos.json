@@ -4,7 +4,7 @@
         "planos": [
             {
                 "tipo": "Essencial",
-                "img": "./src/assets/imgs/iphone.png",
+                "img": "/imgs/iphone.png",
                 "megas": "300Mb",
                 "beneficios": [
                     {
@@ -21,7 +21,7 @@
             {
                 "tipo": "Super",
                 "megas": "500Mb",
-                "img": "./src/assets/imgs/house.png",
+                "img": "/imgs/house.png",
                 "beneficios": [
                     {
                         "nome": "500Mb de internet",
@@ -41,7 +41,7 @@
             {
                 "tipo": "Ultra",
                 "megas": "700Mb",
-                "img": "./src/assets/imgs/joystick.png",
+                "img": "/imgs/joystick.png",
                 "beneficios": [
                     {
                         "nome": "700Mb de internet",
@@ -65,7 +65,7 @@
             {
                 "tipo": "Premium",
                 "megas": "1 Giga",
-                "img": "./src/assets/imgs/foguete.png",
+                "img": "/imgs/foguete.png",
                 "beneficios": [
                     {
                         "nome": "1 giga de internet",

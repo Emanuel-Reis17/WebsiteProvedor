@@ -5,9 +5,9 @@ import Paragraph from "@components/Paragraph";
 import Title from "@components/Title";
 import Block from "@components/Block";
 
-import JoyStick from "@assets/imgs/joystick.png";
-import Foguete from "@assets/imgs/foguete.png";
-import WIFI from "@assets/imgs/wifi.png";
+import JoyStick from "/imgs/joystick.png";
+import Foguete from "/imgs/foguete.png";
+import WIFI from "/imgs/wifi.png";
 import { devices } from "@utils/mediaQueries";
 
 const Content = styled.div`

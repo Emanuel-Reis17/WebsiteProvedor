@@ -6,7 +6,7 @@ import Button from "@components/Button";
 import Logo from "@components/Logo"
 
 import data from "@assets/data/footer.json";
-import Whatsapp from "@assets/imgs/whatsapp-white.png";
+import Whatsapp from "/imgs/whatsapp-white.png";
 import { ArrowUp, ExternalLink } from "lucide-react";
 import { devices } from "@utils/mediaQueries";
 
@@ -157,7 +157,7 @@ const Footer = () => {
             {redes_sociais.map(item => (
               <Link to=''>
                 <ImgContainer>
-                  <Img src={`./src/assets/imgs/${item}`} />
+                  <Img src={`/imgs/${item}`} />
                 </ImgContainer>
               </Link>
             ))}
