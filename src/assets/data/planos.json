@@ -1,0 +1,109 @@
+[
+    {
+        "categoria": "Residencial",
+        "planos": [
+            {
+                "tipo": "Essencial",
+                "img": "./src/assets/imgs/iphone.png",
+                "megas": "300Mb",
+                "beneficios": [
+                    {
+                        "nome": "300Mb de internet",
+                        "icon": "Wifi"
+                    },
+                    {
+                        "nome": "Super App",
+                        "icon": "Mobile"
+                    }
+                ],
+                "preco": 119.90
+            },
+            {
+                "tipo": "Super",
+                "megas": "500Mb",
+                "img": "./src/assets/imgs/house.png",
+                "beneficios": [
+                    {
+                        "nome": "500Mb de internet",
+                        "icon": "Wifi"
+                    },
+                    {
+                        "nome": "Super App",
+                        "icon": "Mobile"
+                    },
+                    {
+                        "nome": "Roteador Wifi 6",
+                        "icon": "Router"
+                    }
+                ],
+                "preco": 139.90
+            },
+            {
+                "tipo": "Ultra",
+                "megas": "700Mb",
+                "img": "./src/assets/imgs/joystick.png",
+                "beneficios": [
+                    {
+                        "nome": "700Mb de internet",
+                        "icon": "Wifi"
+                    },
+                    {
+                        "nome": "Super App",
+                        "icon": "Mobile"
+                    },
+                    {
+                        "nome": "Roteador Wifi 6",
+                        "icon": "Router"
+                    },
+                    {
+                        "nome": "1 ponto extra de Wifi 6",
+                        "icon": "WifiPlus"
+                    }
+                ],
+                "preco": 159.90
+            },
+            {
+                "tipo": "Premium",
+                "megas": "1 Giga",
+                "img": "./src/assets/imgs/foguete.png",
+                "beneficios": [
+                    {
+                        "nome": "1 giga de internet",
+                        "icon": "Wifi"
+                    },
+                    {
+                        "nome": "Instalação imediata",
+                        "icon": "Bolt"
+                    },
+                    {
+                        "nome": "Super App",
+                        "icon": "Mobile"
+                    },
+                    {
+                        "nome": "Roteador Wifi 6",
+                        "icon": "Router"
+                    },
+                    {
+                        "nome": "Até 3 pontos extras de Wifi 6",
+                        "icon": "WifiPlus"
+                    }
+                ],
+                "preco": 199.90
+            }
+        ]
+    },
+    {
+        "categoria": "Empresarial",
+        "planos": [
+            {
+                "tipo": "Empresa Essencial",
+                "beneficios": [
+                    {
+                        "nome": "Super App",
+                        "icon": "Mobile"
+                    }
+                ]
+            }
+        ]
+    }
+]

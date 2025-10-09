@@ -1,0 +1,70 @@
+{
+    "Residencial": [
+        {
+            "id": 0,
+            "pergunta": "Quais planos de internet residencial a WISEFIBER oferece?",
+            "resposta": "Oferecemos planos de fibra ótica com velocidades que vão de 300Mb até 700Mb, todos com Wi-Fi incluso e o nosso super app para você resolver tudo quando quiser."
+        },
+        {
+            "id": 1,
+            "pergunta": "A instalação da internet em casa é rápida?",
+            "resposta": "Sim. Após a confirmação da assinatura, agendamos a instalação em até 48 horas úteis. Nossa equipe técnica deixa tudo pronto para você navegar no mesmo dia."
+        },
+        {
+            "id": 2,
+            "pergunta": "O Wi-Fi cobre toda a minha casa?",
+            "resposta": "Todos os planos incluem roteador de alto desempenho. Para ambientes maiores, oferecemos opções de repetidores inteligentes para ampliar a cobertura."
+        }
+    ],
+    "Empresarial": [
+        {
+            "id": 0,
+            "pergunta": "A WISEFIBER tem planos específicos para empresas?",
+            "resposta": "Sim. Nossos planos empresariais oferecem maior estabilidade, IP fixo sob demanda, suporte prioritário e opções de link dedicado."
+        },
+        {
+            "id": 1,
+            "pergunta": "A internet empresarial suporta múltiplos acessos simultâneos?",
+            "resposta": "Sim. A fibra da WISE é projetada para sustentar operações com muitos dispositivos conectados sem perda de desempenho."
+        },
+        {
+            "id": 2,
+            "pergunta": "Como funciona o suporte para empresas?",
+            "resposta": "Empresas têm atendimento exclusivo e prioritário, com suporte técnico disponível 24/7 e SLA garantido em contrato."
+        }
+    ],
+    "Internet": [
+        {
+            "id": 0,
+            "pergunta": "A WISEFIBER é realmente fibra ótica até minha casa ou empresa?",
+            "resposta": "Sim. Trabalhamos com tecnologia FTTH (Fiber To The Home/Business), o que significa fibra ótica 100% até o ponto de instalação."
+        },
+        {
+            "id": 1,
+            "pergunta": "Existe franquia de dados ou redução de velocidade?",
+            "resposta": "Não. A internet da WISE é ilimitada, sem franquia de dados, sem redução de velocidade e sem pegadinhas."
+        },
+        {
+            "id": 2,
+            "pergunta": "É boa para jogos e streaming?",
+            "resposta": "Sim. Nossa rede tem latência ultrabaixa para games, estabilidade para reuniões de trabalho remoto e velocidade para streaming em 4K em vários dispositivos ao mesmo tempo."
+        }
+    ],
+    "Ajuda": [
+        {
+            "id": 0,
+            "pergunta": "Quais formas de pagamento a WISEFIBER aceita?",
+            "resposta": "Aceitamos cartão de crédito, débito automático, Pix e boleto bancário."
+        },
+        {
+            "id": 1,
+            "pergunta": "Posso cancelar o serviço a qualquer momento?",
+            "resposta": "Sim. Não trabalhamos com fidelidade obrigatória. Você fica porque está satisfeito, não porque está preso a contrato. E convenhamos, depois de provar a estabilidade e praticidade, você não vai querer sair, pois para nós o cliente está em 1º lugar."
+        },
+        {
+            "id": 2,
+            "pergunta": "O que faço se minha internet cair?",
+            "resposta": "Nosso suporte está disponível 24h todos os dias para todos os planos. Mais de 90% dos problemas são resolvidos remotamente em menos de 30 minutos."
+        }
+    ]
+}
